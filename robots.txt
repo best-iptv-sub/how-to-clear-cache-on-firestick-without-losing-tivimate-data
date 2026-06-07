@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://best-iptv-sub.github.io/how-to-clear-cache-on-firestick-without-losing-tivimate-data/sitemap.xml
